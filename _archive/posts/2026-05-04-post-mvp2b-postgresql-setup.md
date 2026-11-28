@@ -8,7 +8,7 @@ series: Car Management API
 series_part: 6
 ---
 
-*This is part 6 of the Car Management API series. [Part 5](/writing/2026-05-03-post-mvp2a-api) covers the API layer and CarsController.*
+*This is part 6 of the Car Management API series. [Part 5](/post-mvp2a-api/) covers the API layer and CarsController.*
 
 ---
 

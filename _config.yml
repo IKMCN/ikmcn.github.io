@@ -19,5 +19,6 @@ exclude:
   - Gemfile.lock
   - node_modules
   - vendor
+  - _archive
   
 future: true

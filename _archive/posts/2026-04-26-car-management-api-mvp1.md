@@ -8,7 +8,7 @@ series: Car Management API
 series_part: 2
 ---
 
-*This is part 2 of the Car Management API series. [Part 1](/writing/2026-04-25-designing-an-agnostic-api) covers the full architecture and MVP roadmap.*
+*This is part 2 of the Car Management API series. [Part 1](/designing-an-agnostic-api/) covers the full architecture and MVP roadmap.*
 
 ---
 

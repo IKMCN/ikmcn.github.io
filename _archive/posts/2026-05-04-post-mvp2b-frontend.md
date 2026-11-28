@@ -8,7 +8,7 @@ series: Car Management API
 series_part: 7
 ---
 
-*This is part 7 of the Car Management API series. [Part 6](/writing/2026-05-04-post-mvp2b-postgresql-setup) covers the PostgreSQL setup and the Dapper repository.*
+*This is part 7 of the Car Management API series. [Part 6](/post-mvp2b-postgresql-setup/) covers the PostgreSQL setup and the Dapper repository.*
 
 ---
 

@@ -1,4 +1,11 @@
-# MVP 2a: Swapping to PostgreSQL with Dapper
+---
+layout: post
+title: "Car Management API — MVP 2A: Swapping to PostgreSQL with Dapper"
+description: "Replacing the in-memory repository with a PostgreSQL implementation behind the same interface."
+date: 2026-05-03
+category: Architecture
+series: Car Management API
+---
 
 In MVP 1 I built the car management system with an in-memory repository. It was enough to get the architecture right and the tests passing, but it was never meant to be permanent. Data disappears the moment the application stops. MVP 2a is where I replace that with a real database — PostgreSQL — using Dapper as the data access layer.
 

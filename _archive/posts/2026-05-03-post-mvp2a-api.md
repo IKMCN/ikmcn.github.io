@@ -1,4 +1,11 @@
-# MVP 2a: Building the API Layer
+---
+layout: post
+title: "Car Management API — MVP 2A: Building the API Layer"
+description: "Creating the Web API project, wiring up dependency injection and building the CarsController."
+date: 2026-05-03
+category: Architecture
+series: Car Management API
+---
 
 With the `PostgreSqlCarRepository` in place, the next step was building the Web API project that exposes the car management system over HTTP. This post covers the API project setup, dependency injection configuration, and the `CarsController`.
 

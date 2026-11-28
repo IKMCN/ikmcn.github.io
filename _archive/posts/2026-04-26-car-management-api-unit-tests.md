@@ -8,7 +8,7 @@ series: Car Management API
 series_part: 3
 ---
 
-*This is part 3 of the Car Management API series. [Part 2](/writing/2026-04-26-car-management-api-mvp1) covers the class library structure.*
+*This is part 3 of the Car Management API series. [Part 2](/car-management-api-mvp1/) covers the class library structure.*
 
 ---
 

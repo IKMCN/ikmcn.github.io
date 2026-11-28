@@ -8,7 +8,7 @@ series: Car Management API
 series_part: 8
 ---
 
-*This is part 8 of the Car Management API series. [Part 7](/writing/2026-05-04-post-mvp2b-frontend) covers the API console frontend.*
+*This is part 8 of the Car Management API series. [Part 7](/post-mvp2b-frontend/) covers the API console frontend.*
 
 ---
 

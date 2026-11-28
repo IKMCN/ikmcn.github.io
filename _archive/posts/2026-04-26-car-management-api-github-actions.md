@@ -8,7 +8,7 @@ series: Car Management API
 series_part: 4
 ---
 
-*This is part 4 of the Car Management API series. [Part 3](/writing/2026-04-26-car-management-api-unit-tests) covers the unit tests themselves.*
+*This is part 4 of the Car Management API series. [Part 3](/car-management-api-unit-tests/) covers the unit tests themselves.*
 
 ---
 

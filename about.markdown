@@ -11,7 +11,7 @@ permalink: /about/
     I work as a test manager... TBC.
   </p>
   <p class="hero-body">
-    I'm working through the C# Academy curriculum to build genuine development skills — not AI-assisted shortcuts, but real understanding I can stand behind in a code review. Every project on this site has been built, tested and understood before it gets published.
+    I'm building small, end-to-end projects to develop genuine development skills — not AI-assisted shortcuts, but real understanding I can stand behind in a code review. Every project on this site has been built, tested and understood before it gets published.
   </p>
   <p class="hero-body">
     Outside of software...TBC
@@ -32,7 +32,7 @@ permalink: /about/
 
 <p class="section-label">Currently</p>
 <p style="font-size:14px; color:var(--text-secondary); line-height:1.75; font-weight:300;">
-  Working through the C# Academy project curriculum — building each project properly, submitting for community review, and writing up what I learned. The portfolio page tracks progress.
+  Rebuilding VideoStore, a small video rental system, one layer at a time: database, class library, API, front ends and tests, writing up each step as I go. The <a href="/videostore/" style="color:var(--text-primary);">VideoStore page</a> tracks progress.
 </p>
 
 <div class="divider"></div>
