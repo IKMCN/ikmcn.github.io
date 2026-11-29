@@ -7,6 +7,8 @@ date: 2026-11-28
 category: Overview
 series: VideoStore
 series_part: 1
+next_title: "VideoStore — Part 2: Building the Database"
+next_url: /videostore-database/
 ---
 
 *Part 1 of the [VideoStore series](/videostore/).*
