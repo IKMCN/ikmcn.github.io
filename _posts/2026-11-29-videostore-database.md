@@ -7,6 +7,8 @@ date: 2026-11-29
 category: Database
 series: VideoStore
 series_part: 2
+next_title: "VideoStore — Part 3: The Class Library"
+next_url: /videostore-class-library/
 ---
 
 *Part 2 of the [VideoStore series](/videostore/). [Part 1](/videostore-overview/) covers the plan and the big picture.*
@@ -201,13 +203,44 @@ All the application's data access goes through stored procedures rather than SQL
 
 The first two were for film: insert one, and get them all.
 
-```sql
--- spFilm_Insert: paste from Database\StoredProcedures\spFilm_Insert.sql
-```
+### spFilm_Insert
 
 ```sql
--- spFilm_GetAll: paste from Database\StoredProcedures\spFilm_GetAll.sql
+CREATE PROCEDURE [dbo].[spFilm_Insert]
+@Title NVARCHAR(200),
+@Genre NVARCHAR(50),
+@Rating NVARCHAR(10),
+@ReleaseYear INT,
+@RunningTimeMins INT,
+@RentalPrice DECIMAL(5,2)
+AS
+BEGIN
+SET NOCOUNT ON;
+INSERT INTO dbo.Film(Title , Genre, Rating,ReleaseYear, RunningTimeMins, RentalPrice)
+VALUES (@Title , @Genre, @Rating, @ReleaseYear, @RunningTimeMins, @RentalPrice);
+END
 ```
+
+- The lines starting with `@` are **parameters**, the values passed in each time the procedure runs. Their types match the Film table's columns.
+- The `INSERT` uses those parameters instead of fixed values, so the same procedure adds any film.
+- There's no `@Id`: `IDENTITY` still numbers the row.
+
+### spFilm_GetAll
+
+```sql
+CREATE PROCEDURE [dbo].[spFilm_GetAll]
+AS
+BEGIN
+SET NOCOUNT ON;
+SELECT ID, Title, Genre, Rating, ReleaseYear, RunningTimeMins, RentalPrice FROM dbo.Film;
+END
+```
+
+No parameters this time. It lists the columns by name rather than using `SELECT *`, so if a column is ever added to the table, what the procedure returns doesn't change without me deciding it should.
+
+`SET NOCOUNT ON` in both stops SQL Server sending back a "1 row affected" message with every statement. It's a small saving, and a common habit at the top of every procedure.
+
+When SSMS exports a procedure to a file, it adds a few lines of its own at the top (`USE [Videostore]`, `SET ANSI_NULLS ON`, `SET QUOTED_IDENTIFIER ON` and some `GO` separators). They're harmless and left in the saved files; I've trimmed them here to show just the procedure.
 
 Each one was tested on its own in SSMS before any C# touched it:
 
