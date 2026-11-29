@@ -29,6 +29,8 @@ Why it's worth it:
 
 Once film works top to bottom, it becomes the template for customer, inventory and the rest.
 
+More on this, including the *other* thing people mean by the name: [Vertical Slices](/vertical-slice/).
+
 ## The project
 
 An **ASP.NET Core Web API** project, `Videstore.Api`, in the same solution, with a reference to the class library:
@@ -92,6 +94,8 @@ The two `AddSingleton` lines are the same wiring, written as rules for ASP.NET t
 When a request arrives, ASP.NET sees that `FilmsController` wants an `IFilmData`. It sees `FilmData` wants an `ISqlDataAccess`, and `SqlDataAccess` wants an `IConfiguration`, which ASP.NET already has loaded from `appsettings.json`. It builds the whole chain and hands it in. I never write `new` for any of them.
 
 This is **dependency injection with a container**. `Program.cs` is what Mark Seemann's *Dependency Injection in .NET* calls the **Composition Root**: the one place where the application is wired together.
+
+More on this: [Dependency Injection](/dependency-injection/).
 
 ### Singleton, scoped or transient
 

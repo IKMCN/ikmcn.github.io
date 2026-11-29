@@ -172,6 +172,8 @@ public class FilmData : IFilmData
 
 `FilmData` is a **repository**: one class per table whose only job is getting data in and out. It makes no decisions about whether something *should* happen; that will be the job of a service layer (rentals will be the first). Tim Corey calls these "Data" classes; most books and job adverts call them "Repository". They're the same thing.
 
+More on this, with diagrams: [The Repository Pattern](/repository-pattern/).
+
 The pattern comes from Martin Fowler's *Patterns of Enterprise Application Architecture*. The idea underneath it is "program to an interface, not an implementation", the first principle in *Head First Design Patterns*.
 
 ## The interfaces
@@ -239,6 +241,8 @@ foreach (var film in films)
 ```
 
 Each piece is **handed** the thing it needs: the config goes into `SqlDataAccess`, which goes into `FilmData`. None of them creates its own dependencies. That's **dependency injection**, done by hand. In Part 4 ASP.NET does exactly this wiring for me, and having written it out once, the API version isn't magic.
+
+More on this: [Dependency Injection](/dependency-injection/).
 
 ## What caught me out
 
