@@ -2,8 +2,7 @@
 layout: post
 title: "Git and GitHub crib sheet"
 subtitle: "Putting a .NET project on GitHub from scratch, and the commands I use every day."
-description: "Creating a repository for an existing Visual Studio solution, pushing it to GitHub, and the everyday Git commands, all from cmd."
-date: 2026-11-29
+permalink: /git/
 category: Tooling
 ---
 
