@@ -8,7 +8,7 @@ permalink: /about/
   <div class="hero-tag">About</div>
   <h1 class="hero-title">Test manager turned <em>developer</em>.</h1>
   <p class="hero-body">
-    I work as a test manager... TBC.
+    I work as a test manager.
   </p>
   <p class="hero-body">
     I'm building small, end-to-end projects to develop genuine development skills — not AI-assisted shortcuts, but real understanding I can stand behind in a code review. Every project on this site has been built, tested and understood before it gets published.
